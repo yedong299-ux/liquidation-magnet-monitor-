@@ -1,11 +1,11 @@
 {
   "ETH_long": {
-    "alert_active": false,
-    "zone_price": null
+    "alert_active": true,
+    "zone_price": 1416.64068
   },
   "ETH_short": {
-    "alert_active": true,
-    "zone_price": 1459.8982500000002
+    "alert_active": false,
+    "zone_price": null
   },
   "BTC_long": {
     "alert_active": false,
