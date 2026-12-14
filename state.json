@@ -9,10 +9,10 @@
   },
   "BTC_long": {
     "alert_active": true,
-    "zone_price": 47873.64428
+    "zone_price": 45168.894720000004
   },
   "BTC_short": {
-    "alert_active": true,
-    "zone_price": 47849.37394
+    "alert_active": false,
+    "zone_price": null
   }
 }
